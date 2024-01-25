@@ -4,7 +4,7 @@ Este projeto contem dois microserviços que representam os contextos separados c
 
 *Swagger do serviço cliente
 
-![swagger_projeto_cliente](https://github.com/cgentilin/ProjetoTeste/assets/47865895/b3748fec-6bc1-4ed1-b13d-16b2202b4645)
+![swagger_projeto_cliente](https://github.com/cgentilin/ProjetoTeste/assets/47865895/ac3d70e4-51ec-4dc5-98ff-9ace4f79bf35)
 
 *Swagger do serviço cartao
 
