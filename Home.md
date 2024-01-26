@@ -7,10 +7,13 @@ Este cenário está representado na figura abaixo, onde foram identificados 2 su
 
 Dessa forma foram implementados dois microserviços que representam os contextos separados cliente e cartão, cada um deles executa em um container independente, que se utilizada uma fila de mensagens aumentaria a resiliência de todo sistema, o banco de dados Mysql também é executado em um container independente, existem duas base de dados db_cliente e db_cartao uma para cada microserviço.
 
-As seguintes ações ou usos do sistema podem ser realizadas pelo usuário, exceto uma que é executada por um worker o processo que analisa as propostas que se aprovadas gera um cartão se reprovadas não. 
+As seguintes ações, de 1 a 4, ou usos do sistema, podem ser realizadas pelo usuário, exceto uma que é executada por um worker, o processo que analisa as propostas, que se aprovadas gera um cartão se reprovadas não. 
+
 
 
 ![fluxoacoes](https://github.com/cgentilin/ProjetoTeste/assets/47865895/7d41b604-1d99-4fa5-9232-b83453fb08e0)
+
+
 
 Swagger do serviço cliente
 
