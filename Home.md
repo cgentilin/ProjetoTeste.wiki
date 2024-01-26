@@ -1,3 +1,9 @@
+
+
+![fluxoacoes](https://github.com/cgentilin/ProjetoTeste/assets/47865895/136fa6ea-1c1b-4ae8-898d-a41754e31e38)
+
+![contexto](https://github.com/cgentilin/ProjetoTeste/assets/47865895/ca3c0731-25f3-4373-834d-cbc54a6c890f)
+
 Este projeto contém dois microserviços que representam os contextos separados cliente e cartão, cada um deles executa em um container separado, que fazem parte de uma network juntamente com o container que executa o Mysql, existem duas base de dados db_cliente e db_cartao uma para cada microserviço. O nome dos containers e as portas mapeadas podem ser vistos no print a seguir. 
 
 ![3container-solucao-rodando](https://github.com/cgentilin/ProjetoTeste/assets/47865895/9e84cd1e-1b7a-4c56-9c24-240d8ca5a599)
