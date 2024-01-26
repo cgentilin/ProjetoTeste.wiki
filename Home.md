@@ -11,6 +11,10 @@ Este projeto contem dois microserviços que representam os contextos separados c
 ![swagger_projeto_cartao](https://github.com/cgentilin/ProjetoTeste/assets/47865895/98ca23e1-9d19-4a28-9fb0-5678c3f5807b)
 
 
-#Testes
+#Testes contexto cliente - microserviço
 ![testesunitariosprojetocliente](https://github.com/cgentilin/ProjetoTeste/assets/47865895/cec85e3e-802a-4faf-9778-e80c6f5f31cd)
+
+#Tests contexto cartão - microserviço
+
+![testesunitariosprojetocartaoproposta](https://github.com/cgentilin/ProjetoTeste/assets/47865895/1d93dca0-2404-4d08-ac75-9b85374c0a72)
 
