@@ -9,6 +9,9 @@ Dessa forma foram implementados dois microserviços que representam os contextos
 
 As seguintes ações ou usos do sistema podem ser realizadas pelo usuário, exceto uma que é executada por um worker o processo que analisa as propostas que se aprovadas gera um cartão se reprovadas não. 
 
+
+![fluxoacoes](https://github.com/cgentilin/ProjetoTeste/assets/47865895/7d41b604-1d99-4fa5-9232-b83453fb08e0)
+
 Swagger do serviço cliente
 
 ![swagger_projeto_cliente](https://github.com/cgentilin/ProjetoTeste/assets/47865895/ac3d70e4-51ec-4dc5-98ff-9ace4f79bf35)
