@@ -9,8 +9,6 @@ Dessa forma foram implementados dois microserviços que representam os contextos
 
 As seguintes ações ou usos do sistema podem ser realizadas pelo usuário, exceto uma que é executada por um worker o processo que analisa as propostas que se aprovadas gera um cartão se reprovadas não. 
 
-![contexto](https://github.com/cgentilin/ProjetoTeste/assets/47865895/15e8b4f4-115b-43cc-91e5-35aea2f2c7d9)
-
 
 ![3container-solucao-rodando](https://github.com/cgentilin/ProjetoTeste/assets/47865895/9e84cd1e-1b7a-4c56-9c24-240d8ca5a599)
 
